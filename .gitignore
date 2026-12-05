@@ -11,3 +11,5 @@ config/*credentials*
 *credentials*.cfg
 *.keystore
 *.jks
+
+/rust/target/
